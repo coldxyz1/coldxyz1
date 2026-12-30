@@ -545,3 +545,9 @@ if __name__ == "__main__":
     out.mkdir(parents=True, exist_ok=True)
     (out / "overcharge.svg").write_text(svg(days, args.user))
     (out / "overcharge-mobile.svg").write_text(svg(days, args.user, mobile=True))
+
+    import tokyo
+
+    for mobile in (False, True):
+        file = "call-of-the-night-mobile.svg" if mobile else "call-of-the-night.svg"
+        (out / file).write_text(tokyo.svg(days, args.user, streaks, mobile), encoding="utf-8")
