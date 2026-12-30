@@ -6,11 +6,9 @@ PROJECTS = [
     ("nightjar", "Nightjar", ["Light music player for", "Windows, written in Rust"]),
     ("dusty", "Dusty", ["Finds big games and files", "you haven't used in ages"]),
     ("pulse", "Pulse", ["Windows launcher, clipboard", "history and file search"]),
-    ("orarend", "orarend_tervezo", ["Timetable planner for", "SZE engineering students"]),
-    ("emelt", "emelt_matek", ["Practice site for the advanced", "maths school-leaving exam"]),
 ]
 W, H = 148, 46
-PAPERS = [("#f3c7c4", "#eab4b6"), ("#f6d6b4", "#eec49d"), ("#cfc6ee", "#bfb4e4"), ("#bfd6ee", "#abc6e4"), ("#e6c4e2", "#d9b1d6")]
+PAPERS = [("#f3c7c4", "#eab4b6"), ("#f6d6b4", "#eec49d"), ("#cfc6ee", "#bfb4e4")]
 
 if __name__ == "__main__":
     out = Path(__file__).parent / "tickets"
