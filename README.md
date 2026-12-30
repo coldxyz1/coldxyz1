@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/coldxyz1/coldxyz1/output/station-mobile.svg">
-    <img src="https://raw.githubusercontent.com/coldxyz1/coldxyz1/output/station.svg" width="100%" alt="A pixel-art anime scene: a girl with headphones and a black cat wait at a seaside station at dusk. Every lantern in the sky is a day I wrote code.">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/coldxyz1/coldxyz1/output/overcharge-mobile.svg">
+    <img src="https://raw.githubusercontent.com/coldxyz1/coldxyz1/output/overcharge.svg" width="100%" alt="A pixel-art anime scene: a storm rider on a rooftop above a neon city in the rain. Every spark in the sky is a day I wrote code; they charge her until the city blacks out and she lets it all go.">
   </picture>
 </p>
 
