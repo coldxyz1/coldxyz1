@@ -35,4 +35,4 @@ for slug, name, lines in PROJECTS:
     alt = f"{name}: {' '.join(lines)}"
     (out / f"{slug}.svg").write_text(
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W * 2}" height="{H * 2}" role="img" aria-label="{alt}">'
-        f'<title>{alt}</title><image width="{W}" height="{H}" style="image-rendering:pixelated" href="{png(im, 4)}"/></svg>')
+        f'<title>{alt}</title><image width="{W}" height="{H}" href="{png(im, 4)}"/></svg>')

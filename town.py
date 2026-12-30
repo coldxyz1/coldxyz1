@@ -457,7 +457,7 @@ def svg(days, title, mobile=False):
     base, m = paint(days, title, mobile)
     W, rnd, out = m["width"], random.Random(5), []
     add = out.append
-    S = 2 if mobile else 3
+    S = 3 if mobile else 4
     label = (f"A pixel-art town on a snowy night. Every house is a month and every window is a day; "
              f"the lit windows are days {title} wrote code. {m['total']} contributions in the last year, "
              f"current streak {m['now']}, longest streak {m['best']}.")
@@ -472,7 +472,7 @@ def svg(days, title, mobile=False):
         ride.append(f"{i * 1.25:.2f}%{{transform:translate({x:.1f}px,{street_y(x + 7, W) - 9:.1f}px) rotate({slope:.1f}deg)}}")
     ride.append(f"100%{{transform:translate({W + 26}px,{street_y(W, W) - 9:.1f}px)}}")
     add("<style>"
-        "image{image-rendering:pixelated}"
+        ".a{image-rendering:pixelated}"
         "@keyframes on{0%{opacity:0}40%{opacity:1}55%{opacity:.35}100%{opacity:1}}"
         "@keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}"
         "@keyframes sky{0%,100%{opacity:.25;transform:translateX(-7px)}50%{opacity:1;transform:translateX(7px)}}"
