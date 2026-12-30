@@ -278,9 +278,9 @@ def dashboard(mobile):
 
 
 sprites = {
-    "kitten": {"w": 104, "h": 94, "n": 128, "len": 8, "rows": 1},
-    "kou": {"w": 140, "h": 204, "n": 144, "len": 8, "rows": 2},
-    "nazuna": {"w": 166, "h": 204, "n": 288, "len": 16, "rows": 4},
+    "kitten": {"w": 112, "h": 96, "n": 128, "len": 8, "rows": 1},
+    "kou": {"w": 144, "h": 208, "n": 144, "len": 8, "rows": 2},
+    "nazuna": {"w": 176, "h": 208, "n": 288, "len": 16, "rows": 4},
 }
 
 
