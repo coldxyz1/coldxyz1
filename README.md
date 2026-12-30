@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/coldxyz1/coldxyz1/output/overcharge-mobile.svg">
-    <img src="https://raw.githubusercontent.com/coldxyz1/coldxyz1/output/overcharge.svg" width="100%" alt="A pixel-art anime scene: a storm rider on a rooftop above a neon city in the rain. Every spark in the sky is a day I wrote code; they charge her until the city blacks out and she lets it all go.">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/coldxyz1/coldxyz1/output/call-of-the-night-mobile.svg">
+    <img src="https://raw.githubusercontent.com/coldxyz1/coldxyz1/output/call-of-the-night.svg" width="100%" alt="Call of the Night in pixel art. Kou, Nazuna and a kitten watch a train cross Tokyo. Each star above them marks a day I contributed on GitHub.">
   </picture>
 </p>
 
