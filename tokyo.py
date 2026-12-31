@@ -298,7 +298,18 @@ def film(key, x, y, size=1):
         if rows > 1:
             css("y" + key, "to{transform:translateY(-" + str(h * rows) + "px)}")
             frame = anim(frame, "y" + key, dur, 0, f"steps({rows},end)")
-    return pos(x, y, group(frame, f'clip-path="url(#{clip})"'), size)
+    # Rasterize one cell before scaling the banner. Firefox otherwise snaps the
+    # translated sheet to device pixels and shifts even stationary body parts.
+    tile = "frame-" + key
+    strip = "strip-" + key
+    defs.append(group(frame, f'id="{strip}"'))
+    defs.append(
+        f'<pattern id="{tile}" patternUnits="userSpaceOnUse" width="{w}" height="{h}">'
+        f'<use xlink:href="#{strip}"/></pattern>'
+    )
+    direct = group(f'<use xlink:href="#{strip}"/>', f'class="direct" clip-path="url(#{clip})"')
+    cell = rect(0, 0, w, h, f"url(#{tile})", 'class="cell"')
+    return pos(x, y, direct + cell, size)
 
 
 def ellipse(x, y, rx, ry, c, o):
@@ -499,6 +510,7 @@ def svg(days, user, streaks, mobile=False):
     stage += dashboard(mobile)
     style = (
         "".join(styles)
+        + ".cell{display:none}@supports (-moz-appearance:none){.direct{display:none}.cell{display:inline}}"
         + "@media(prefers-reduced-motion:reduce){*{animation:none!important}.moving{display:none}}"
     )
     title = (
